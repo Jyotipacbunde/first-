@@ -1,0 +1,19 @@
+*{
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+}
+body{
+	background-color:black;
+    height:100vh;
+	display:flex;
+	justify-content: center;
+	align-items:center;
+	color:#17d4fe;
+	font-weight:400;
+	font-family:orbitron;
+}
+.box{
+	font-size:68px;
+	 text-shadow: 5px 5px 5px #17d4fe;
+}
